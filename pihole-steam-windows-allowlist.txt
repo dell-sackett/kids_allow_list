@@ -28,3 +28,11 @@ msftconnecttest.com
 sls.update.microsoft.com
 fe2.update.microsoft.com
 fe3.delivery.mp.microsoft.com
+
+# Windows NTP
+windows.com
+0.pool.ntp.org
+1.pool.ntp.org
+2.pool.ntp.org
+3.pool.ntp.org
+
