@@ -1,0 +1,46 @@
+# Pi-hole Allowlist: Steam & Windows Updates
+# Format: Standard list (exact domains and regex patterns separated by comments)
+# Note: Pi-hole Gravity subscriptions only import exact domains automatically.
+# Copy and paste the regex lines manually under Domains > RegEx filter in your Pi-hole web UI.
+
+# ==========================================
+# EXACT DOMAINS (Compatible with Pi-hole Gravity / Adlist subscriptions)
+# ==========================================
+
+# Steam Core
+store.steampowered.com
+api.steampowered.com
+steamcommunity.com
+media.steampowered.com
+cdn.steampowered.com
+clientconfig.akamai.steamstatic.com
+steamcdn-a.akamaihd.net
+
+# Windows Update & Microsoft Services
+windowsupdate.com
+update.microsoft.com
+dl.delivery.mp.microsoft.com
+ctldl.windowsupdate.com
+wdcp.microsoft.com
+www.msftconnecttest.com
+msftconnecttest.com
+sls.update.microsoft.com
+fe2.update.microsoft.com
+fe3.delivery.mp.microsoft.com
+
+# ==========================================
+# REGEX PATTERNS (Add manually via Pi-hole UI -> Domains -> RegEx filter)
+# ==========================================
+
+# Steam Regex
+# (\.|^)steampowered\.com$
+# (\.|^)steamcommunity\.com$
+# (\.|^)steamstatic\.com$
+# (\.|^)steamserver\.net$
+# (\.|^)steamcontent\.com$
+
+# Windows Update Regex
+# (\.|^)windowsupdate\.com$
+# (\.|^)update\.microsoft\.com$
+# (\.|^)delivery\.mp\.microsoft\.com$
+# (\.|^)windowsupdate\.microsoft\.com$
